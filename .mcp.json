@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "arogyavaani-healthcare": {
+      "command": "python",
+      "args": ["-m", "app.mcp.server"],
+      "cwd": "./backend",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

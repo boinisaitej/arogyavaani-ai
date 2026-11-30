@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Emergency Warning Signs (WHO / NHM India)",
+    "source_url": "https://www.who.int/emergencies",
+    "review_date": "2025-01-15",
+    "language": "en",
+    "tags": "emergency,warning,urgent,critical,chest_pain,breathing,stroke",
+    "review_status": "curated",
+    "content": "Emergency warning signs requiring immediate medical attention:\n- Severe difficulty breathing or shortness of breath\n- Persistent chest pain, tightness, or pressure\n- Sudden confusion or inability to stay awake\n- Seizures or convulsions\n- Sudden weakness on one side of body, face drooping, or slurred speech\n- Severe bleeding that will not stop\n- Unconsciousness or unresponsiveness\n- Suspected pesticide/chemical poisoning or snakebite\n- Pregnancy bleeding or infant unresponsiveness\nCall 112 or 108 Ambulance immediately or go to the nearest emergency hospital."
+  },
+  {
+    "title": "అత్యవసర హెచ్చరిక సంకేతాలు (WHO / NHM)",
+    "source_url": "https://www.who.int/emergencies",
+    "review_date": "2025-01-15",
+    "language": "te",
+    "tags": "emergency,warning,urgent,telugu",
+    "review_status": "curated",
+    "content": "వెంటనే వైద్య సహాయం అవసరమైన అత్యవసర హెచ్చరిక సంకేతాలు:\n- తీవ్రమైన శ్వాస ఇబ్బంది\n- నిరంతర ఛాతీ నొప్పి లేదా ఒత్తిడి\n- మూర్ఛలు లేదా స్పృహ కోల్పోవడం\n- శరీరం ఒక వైపు అకస్మాత్తుగా బలహీనత లేదా మాట రాకపోవడం\n- తీవ్రమైన రక్తస్రావం\n- పాము కాటు లేదా పురుగు మందు విషప్రయోగం\nవెంటనే 112 లేదా 108కి కాల్ చేయండి లేదా సమీపంలోని అత్యవసర ఆసుపత్రికి వెళ్ళండి."
+  },
+  {
+    "title": "आपातकालीन चेतावनी संकेत (WHO / NHM)",
+    "source_url": "https://www.who.int/emergencies",
+    "review_date": "2025-01-15",
+    "language": "hi",
+    "tags": "emergency,warning,urgent,hindi",
+    "review_status": "curated",
+    "content": "तुरंत चिकित्सा सहायता की आवश्यकता वाले आपातकालीन संकेत:\n- सांस लेने में गंभीर कठिनाई\n- सीने में लगातार दर्द या दबाव\n- बेहोशी, दौरे या प्रतिक्रिया न देना\n- शरीर के एक हिस्से में अचानक कमजोरी या बोलने में कठिनाई\n- गंभीर रक्तस्राव, सांप का काटना या कीटनाशक विषाक्तता\nतुरंत 112 या 108 एम्बुलेंस पर कॉल करें या निकटतम आपातकालीन अस्पताल जाएं।"
+  },
+  {
+    "title": "Heat-Related Illness Prevention for Farmers",
+    "source_url": "https://www.who.int/health-topics/heat",
+    "review_date": "2025-02-01",
+    "language": "en",
+    "tags": "heat,farmer,agricultural,dizziness,headache,rural,prevention",
+    "review_status": "curated",
+    "content": "Heat Exhaustion Symptoms: heavy sweating, weakness, dizziness, headache, nausea, muscle cramps.\nHeat Stroke (EMERGENCY): body temperature above 104F (40C), confusion, unconsciousness, hot dry skin.\nPrecautions: Drink water every 15-20 minutes while working in fields; rest in shade every hour; avoid peak midday sun (12 PM - 3 PM); wear loose cotton clothes and a head covering."
+  },
+  {
+    "title": "Common Symptoms - Headache & Dizziness",
+    "source_url": "https://www.nhm.gov.in",
+    "review_date": "2025-01-20",
+    "language": "en",
+    "tags": "headache,dizziness,common,precaution",
+    "review_status": "curated",
+    "content": "Headache & Dizziness Guidance:\n- Rest in a cool, quiet place and stay hydrated with clean water.\n- Seek prompt doctor evaluation at a PHC if headache is sudden and severe, follows a head injury, or comes with fever, stiff neck, blurred vision, or vomiting."
+  },
+  {
+    "title": "Common Symptoms - Fever & Vector-Borne Precautions",
+    "source_url": "https://www.nhm.gov.in",
+    "review_date": "2025-01-20",
+    "language": "en",
+    "tags": "fever,malaria,dengue,infection,precaution,common",
+    "review_status": "curated",
+    "content": "Fever Guidance:\n- Stay hydrated with clean water, ORS, or coconut water and rest.\n- Visit a Primary Health Centre (PHC) for blood testing if fever lasts more than 2-3 days, reaches above 103F (39.4C), or occurs with chills, rash, severe joint pain, or vomiting.\n- Use mosquito nets and avoid stagnant water around homes."
+  },
+  {
+    "title": "सामान्य लक्षण - बुखार और बचाव",
+    "source_url": "https://www.nhm.gov.in",
+    "review_date": "2025-01-20",
+    "language": "hi",
+    "tags": "fever,common,hindi,precaution",
+    "review_status": "curated",
+    "content": "बुखार मार्गदर्शन:\n- पर्याप्त पानी, ORS या नारियल पानी पिएं और आराम करें।\n- यदि बुखार 2-3 दिन से अधिक रहे, 103F से ऊपर हो, या कंपकंपी, दाने, तेज सिरदर्द या सांस की तकलीफ हो, तो PHC में डॉक्टर से जांच कराएं।"
+  },
+  {
+    "title": "Diarrhea, Safe Water & Child Dehydration Warning",
+    "source_url": "https://www.who.int/health-topics/diarrhoea",
+    "review_date": "2025-02-10",
+    "language": "en",
+    "tags": "diarrhea,vomiting,stomach_pain,dehydration,child,ors,water",
+    "review_status": "curated",
+    "content": "Diarrhea & Dehydration Guidance:\n- Drink boiled or safe treated water and Oral Rehydration Solution (ORS) in small frequent sips.\n- Urgent PHC / Hospital care needed if a child has sunken eyes, cries without tears, is unusually sleepy, cannot drink fluids, or has blood in stool."
+  },
+  {
+    "title": "Respiratory Infections & Persistent Cough Awareness",
+    "source_url": "https://www.mohfw.gov.in",
+    "review_date": "2025-02-05",
+    "language": "en",
+    "tags": "cough,cold,respiratory,tb,phc",
+    "review_status": "curated",
+    "content": "Cough & Cold Guidance:\n- Most mild viral colds improve with rest and warm fluids.\n- Visit a PHC or Designated Microscopy Centre if cough lasts 2 weeks or more, or if accompanied by fever, weight loss, night sweats, or blood in sputum.\n- Seek emergency care immediately for fast breathing or chest indrawing in children."
+  },
+  {
+    "title": "Healthcare Navigation - Rural Care Levels in India",
+    "source_url": "https://www.nhm.gov.in",
+    "review_date": "2025-01-10",
+    "language": "en",
+    "tags": "navigation,care_level,rural,india,asha,phc,chc",
+    "review_status": "curated",
+    "content": "Care Levels in Rural India:\n1. ASHA Worker: Village-level first contact for maternal/child guidance, preventive advice, and referral help.\n2. Primary Health Centre (PHC): Outpatient doctor care, basic blood/urine testing, maternal care, and referrals.\n3. Community Health Centre (CHC): Block-level 30-bed hospital with specialist doctors and emergency care.\n4. District Hospital: Comprehensive inpatient, surgical, ICU, and blood bank services.\n5. Emergency (112 / 108): Immediate ambulance dispatch and emergency stabilization."
+  }
+]
